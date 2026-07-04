@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Recommender Options</title>
+  <link rel="stylesheet" href="options.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Settings</h1>
+    <div class="card">
+      <label for="apiKey">Gemini API Key</label>
+      <p class="description">Enter your Gemini API key to enable AI-powered recommendations.</p>
+      <input type="password" id="apiKey" placeholder="AIzaSy...">
+      <button id="saveBtn">Save Key</button>
+      <div id="status"></div>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>

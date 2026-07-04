@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Next Video AI</title>
+  <link rel="stylesheet" href="sidepanel.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header">
+    <h2>✨ Next Video AI</h2>
+  </div>
+  
+  <div class="content" id="contentArea">
+    <div id="setup" class="setup hidden">
+      <p>⚠️ API Key Missing</p>
+      <p class="small">Please configure your Gemini API Key in the extension options to use this feature.</p>
+      <button id="optionsBtn" class="btn">Open Options</button>
+    </div>
+
+    <div id="mainView" class="hidden">
+      <div id="videoContext" class="context-card">
+        <p class="label">Currently Watching</p>
+        <p id="videoTitle" class="video-title">Loading...</p>
+        <p id="videoChannel" class="video-channel">...</p>
+      </div>
+      
+      <button id="generateBtn" class="btn generate-btn">Generate Recommendations</button>
+      
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Curating recommendations...</p>
+      </div>
+      
+      <div id="recommendations" class="recommendations">
+        <!-- AI Results go here -->
+      </div>
+      
+      <div id="error" class="error hidden"></div>
+    </div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
